@@ -55,6 +55,18 @@ sourmash sketch dna -f -p k=31,scaled=1000,abund --singleton <your multi-FASTA f
 For more information on Sourmash sketching, refer to [Sourmash documentation](https://sourmash.readthedocs.io/en/latest/) for details.
 
 ### Step 2. Sample preparation
+The input metagenomic sample needs to be sketched as well. You should use the same k value (which stands for k-mer size) and scale factor as that of the reference database.
 
+An example:
+```bash
+sourmash sketch dna -f -p k=31,scaled=1000,abund -o sample.sig.zip <input FASTA/Q file>
+```
 
+### Step 3. Preprocessing reference genome
+
+### Step 4. Running YACHT
+
+### Understanding the output
+
+### Convert YACHT output to other popular output formats
 
