@@ -27,4 +27,34 @@ conda activate yacht
 ## Usage
 The workflow for YACHT is as follows: Create sketches of your reference database genomes and of your sample, create a reference dictionary matrix, and then run the YACHT algorithm.
 
+### Step 1. Reference genome database preparation
+
+#### Option 1. Use pre-built databases
+We require a reference database in the form of [Sourmash](https://sourmash.readthedocs.io/en/latest/) sketches of a collection of microbial genomes. You can either use one of the pre-created and ready-to-use databases that can be found [here]( https://sourmash.readthedocs.io/en/latest/databases.html) or create your own. Among the pre-created databases, we recommend the [GTDB genomic representatives database](https://farm.cse.ucdavis.edu/~ctbrown/sourmash-db/gtdb-rs214/gtdb-rs214-reps.k31.zip), which can be be downloaded using the following code:
+
+```bash
+wget https://farm.cse.ucdavis.edu/~ctbrown/sourmash-db/gtdb-rs214/gtdb-rs214-reps.k31.zip
+```
+You can also use other databases, the only requirement is to have them downloaded in the "Zipfile collection" format.
+
+#### Option 2. Sketch your own database
+Alternatively, you can also use a custom database. All you need to do is to create a Sourmash sketch of the FASTA/FASTQ files of your reference database genome. Below is an example of how you can do it.
+
+If you have a single FASTA file with one genome per record:
+
+```bash
+sourmash sketch dna -f -p k=31,scaled=1000,abund --singleton <your multi-FASTA file> -o training_database.sig.zip
+```
+
+If you have a directory of FASTA files, one per genome:
+
+```bash
+sourmash sketch dna -f -p k=31,scaled=1000,abund --singleton <your multi-FASTA file> -o training_database.sig.zip
+```
+
+For more information on Sourmash sketching, refer to [Sourmash documentation](https://sourmash.readthedocs.io/en/latest/) for details.
+
+### Step 2. Sample preparation
+
+
 
