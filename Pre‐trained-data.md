@@ -16,6 +16,7 @@
 |51|0.9995|[Download](https://zenodo.org/records/10113522/files/genbank-2022.03-archaea-k51_0.9995_pretrained.zip?download=1)|
 
 ### Fungi
+
 | K-mer size| ANI | Zip file   | 
 |21|0.8|[Download](https://zenodo.org/records/10113542/files/genbank-2022.03-fungi-k21_0.80_pretrained.zip?download=1)|
 |21|0.95|[Download](https://zenodo.org/records/10113616/files/genbank-2022.03-fungi-k21_0.95_pretrained.zip?download=1)|
