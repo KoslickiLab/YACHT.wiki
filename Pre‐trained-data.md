@@ -1,8 +1,6 @@
 ## Databases by Taxonomy
 ### Archaea
 
-| File                      | Content                                                     |
-| ------------------------- | ----------------------------------------------------------- |
-| gtdb-rs214-reps.k31.zip   | Pre-built k-mer sketch file for GTDB representative genomes |
-| training_database.sig.zip | K-mer sketch file for your selected reference genomes       |
-| sample.sig.zip            | K-mer sketch file for your input sample                     |
+| K-mer size   | ANI  | Zip file                | 
+| -------------|------|---------------------------------------------------- |
+|   21         | 0.8  | [Download](https://zenodo.org/records/10113612/files/genbank-2022.03-archaea-k21_0.80_pretrained.zip?download=1)|
