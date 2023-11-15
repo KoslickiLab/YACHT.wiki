@@ -15,7 +15,6 @@
 |51|0.995|[Download](https://zenodo.org/records/10113570/files/genbank-2022.03-archaea-k51_0.995_pretrained.zip?download=1)
 |51|0.9995|[Download](https://zenodo.org/records/10113522/files/genbank-2022.03-archaea-k51_0.9995_pretrained.zip?download=1)|
 
-### Fungi
 
 
 
