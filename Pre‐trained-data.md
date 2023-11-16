@@ -35,7 +35,7 @@ These databases were pre-trained using the 214 release of bacterial and archaeal
 |31|0.9995|[Download](https://zenodo.org/records/10113594/files/genbank-2022.03-archaea-k31_0.9995_pretrained.zip?download=1)|
 |51|0.8|[Download](https://zenodo.org/records/10113602/files/genbank-2022.03-archaea-k51_0.80_pretrained.zip?download=1)|
 |51|0.95|[Download](https://zenodo.org/records/10113566/files/genbank-2022.03-archaea-k51_0.95_pretrained.zip?download=1)|
-|51|0.995|[Download](https://zenodo.org/records/10113570/files/genbank-2022.03-archaea-k51_0.995_pretrained.zip?download=1)
+|51|0.995|[Download](https://zenodo.org/records/10113570/files/genbank-2022.03-archaea-k51_0.995_pretrained.zip?download=1)|
 |51|0.9995|[Download](https://zenodo.org/records/10113522/files/genbank-2022.03-archaea-k51_0.9995_pretrained.zip?download=1)|
 
 ### Fungi
