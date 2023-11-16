@@ -1,4 +1,26 @@
 ## Databases by Taxonomy
+
+
+
+### GTDB-RS214 databases
+These databases were pre-trained using the 214 release of bacterial and archaeal data from GTDB, which GTDB spans 402,709 genomes organized into 85,205 species clusters. For more information on the raw data, refer to the statistics [here](https://gtdb.ecogenomic.org/stats/r214).
+
+
+| K-mer size| ANI | Zip file   |
+|----|----|----|
+|21|0.8|[Download](https://zenodo.org/records/10113554/files/gtdb-rs214-reps.k21_0.80_pretrained.zip?download=1)|
+|21|0.95|[Download](https://zenodo.org/records/10113530/files/gtdb-rs214-reps.k21_0.95_pretrained.zip?download=1)|
+|21|0.995|[Download](https://zenodo.org/records/10113562/files/gtdb-rs214-reps.k21_0.995_pretrained.zip?download=1)|
+|21|0.9995|[Download](https://zenodo.org/records/10113548/files/gtdb-rs214-reps.k21_0.9995_pretrained.zip?download=1)|
+|31|0.8|[Download](https://zenodo.org/records/10113586/files/gtdb-rs214-reps.k31_0.80_pretrained.zip?download=1)|
+|31|0.95|[Download](https://zenodo.org/records/10113538/files/gtdb-rs214-reps.k31_0.95_pretrained.zip?download=1)|
+|31|0.995|[Download](https://zenodo.org/records/10113550/files/gtdb-rs214-reps.k31_0.995_pretrained.zip?download=1)|
+|31|0.9995|[Download](https://zenodo.org/records/10113576/files/gtdb-rs214-reps.k31_0.9995_pretrained.zip?download=1)|
+|51|0.8|[Download](https://zenodo.org/records/10113580/files/gtdb-rs214-reps.k51_0.80_pretrained.zip?download=1)|
+|51|0.95|[Download](https://zenodo.org/records/10113540/files/gtdb-rs214-reps.k51_0.95_pretrained.zip?download=1)|
+|51|0.995|[Download](https://zenodo.org/records/10113614/files/gtdb-rs214-reps.k51_0.995_pretrained.zip?download=1)|
+|51|0.9995|[Download]（https://zenodo.org/records/10113572/files/gtdb-rs214-reps.k51_0.9995_pretrained.zip?download=1）|
+
 ### Archaea
 
 | K-mer size| ANI | Zip file   |
