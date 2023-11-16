@@ -19,7 +19,7 @@ These databases were pre-trained using the 214 release of bacterial and archaeal
 |51|0.8|[Download](https://zenodo.org/records/10113580/files/gtdb-rs214-reps.k51_0.80_pretrained.zip?download=1)|
 |51|0.95|[Download](https://zenodo.org/records/10113540/files/gtdb-rs214-reps.k51_0.95_pretrained.zip?download=1)|
 |51|0.995|[Download](https://zenodo.org/records/10113614/files/gtdb-rs214-reps.k51_0.995_pretrained.zip?download=1)|
-|51|0.9995|[Download]（https://zenodo.org/records/10113572/files/gtdb-rs214-reps.k51_0.9995_pretrained.zip?download=1)|
+|51|0.9995|[Download](https://zenodo.org/records/10113572/files/gtdb-rs214-reps.k51_0.9995_pretrained.zip?download=1)|
 
 ### Archaea
 
