@@ -7,7 +7,7 @@ YACHT stands for **Y**es/No **A**nswers to **C**ommunity membership via **H**ypo
 >Koslicki, D., White, S., Ma, C., & Novikov, A. (2023). YACHT: an ANI-based statistical test to detect microbial presence/absence in a metagenomic sample. bioRxiv, 2023-04.
 
 
-[Yacht.pdf](https://github.com/KoslickiLab/YACHT/files/14054447/Yacht.pdf)
+![YACHT workflow](https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FcfbJcfizQkEjG1k9sxkvrd%2FYacht%3Ftype%3Dwhiteboard%26node-id%3D0%253A1%26t%3Dg5ISyWsfCzOdAeTd-1)
 
 ## Installation
 ### Conda
