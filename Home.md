@@ -5,8 +5,6 @@ YACHT stands for **Y**es/No **A**nswers to **C**ommunity membership via **H**ypo
 
 ### YACHT workflow
 
-![YACHT workflow](https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FcfbJcfizQkEjG1k9sxkvrd%2FYacht%3Ftype%3Dwhiteboard%26node-id%3D0%253A1%26t%3Dg5ISyWsfCzOdAeTd-1)
-
 <img width="2543" alt="Yacht" src="https://github.com/KoslickiLab/YACHT/assets/44219340/406cdc8d-5eb5-4943-9fa2-34e8e0682050">
 
 
