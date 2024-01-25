@@ -7,7 +7,11 @@ YACHT stands for **Y**es/No **A**nswers to **C**ommunity membership via **H**ypo
 
 ![YACHT workflow](https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FcfbJcfizQkEjG1k9sxkvrd%2FYacht%3Ftype%3Dwhiteboard%26node-id%3D0%253A1%26t%3Dg5ISyWsfCzOdAeTd-1)
 
+[Yacht.pdf](https://github.com/KoslickiLab/YACHT/files/14054748/Yacht.pdf)
+
+
 ### Use case examples (temp)
+
 [Contamination detection](https://github.com/KoslickiLab/YACHT/blob/use_case_examples/use_case_examples/contamination_detection_example/contamination_detection_example.md)
 
 [Pathogen detection](https://github.com/KoslickiLab/YACHT/blob/use_case_examples/use_case_examples/pathogen_detection_example/pathogen_detection_example.md)
