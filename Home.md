@@ -9,6 +9,7 @@ YACHT stands for **Y**es/No **A**nswers to **C**ommunity membership via **H**ypo
 
 ### Use case examples (temp)
 [Contamination detection](https://github.com/KoslickiLab/YACHT/blob/use_case_examples/use_case_examples/contamination_detection_example/contamination_detection_example.md)
+
 [Pathogen detection](https://github.com/KoslickiLab/YACHT/blob/use_case_examples/use_case_examples/pathogen_detection_example/pathogen_detection_example.md)
 
 
