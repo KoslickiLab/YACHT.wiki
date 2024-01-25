@@ -5,7 +5,7 @@ YACHT stands for **Y**es/No **A**nswers to **C**ommunity membership via **H**ypo
 
 ### YACHT workflow
 
-<img width="2543" alt="Yacht" src="https://github.com/KoslickiLab/YACHT/assets/44219340/406cdc8d-5eb5-4943-9fa2-34e8e0682050">
+<img width="2543" alt="Yacht (1)" src="https://github.com/KoslickiLab/YACHT/assets/44219340/ec7e12db-cbd3-44b1-ab07-87055492a013">
 
 
 ### Use case examples (temp)
