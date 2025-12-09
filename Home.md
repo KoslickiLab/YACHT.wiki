@@ -12,8 +12,15 @@ YACHT stands for **Y**es/No **A**nswers to **C**ommunity membership via **H**ypo
 
 ### Use case examples (temp)
 
-[Contamination detection](https://github.com/KoslickiLab/YACHT/blob/use_case_examples/use_case_examples/contamination_detection_example/contamination_detection_example.md)
 
-[Pathogen detection](https://github.com/KoslickiLab/YACHT/blob/use_case_examples/use_case_examples/pathogen_detection_example/pathogen_detection_example.md)
+To showcase the use of YACHT, we provide three examples of application for taxonomic identificatin for metagenomic studies [here](https://github.com/KoslickiLab/YACHT/blob/main/use_case_examples/README.md).
+
+In particular, we highlight three scenarios: [Low Abundance Samples](https://github.com/KoslickiLab/YACHT/blob/main/use_case_examples/low_abundance_samples/README.md)
+, [metagenome-assembled genome (MAG) fishing](https://github.com/KoslickiLab/YACHT/blob/main/use_case_examples/MAG_fishing/README.md), and [Synthetic Metagenomes](https://github.com/KoslickiLab/YACHT/blob/main/use_case_examples/synthetic_metagenome/README.md). Through these examples, we illustrate how YACHT’s flexible parameters—such as k-size, ANI, and minimum coverage—can be adjusted to influence results and provide deeper insight into the taxonomic composition of these samples.
+
+
+
+
+
 
 
