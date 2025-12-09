@@ -10,7 +10,7 @@ YACHT stands for **Y**es/No **A**nswers to **C**ommunity membership via **H**ypo
 <img width="2543" alt="Yacht (1)" src="https://github.com/KoslickiLab/YACHT/assets/44219340/ec7e12db-cbd3-44b1-ab07-87055492a013">
 
 
-### Use case examples (temp)
+### Use case examples
 
 
 To showcase the use of YACHT, we provide three examples of application for taxonomic identificatin for metagenomic studies [here](https://github.com/KoslickiLab/YACHT/blob/main/use_case_examples/README.md).
